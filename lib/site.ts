@@ -9,7 +9,6 @@ export const site = {
 
   /** Short selling points — shown on the home hero and the location page. */
   highlights: [
-    "Car Accidents & Personal Injury",
     "Same-Day Appointments Available",
     "Open 7 days a week",
     "Multilingual Support Available On-Site",
