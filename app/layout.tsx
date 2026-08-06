@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Roboto } from "next/font/google";
+import SiteHeader from "@/components/SiteHeader";
 import { site } from "@/lib/site";
 import "./globals.css";
 
@@ -11,7 +12,10 @@ const roboto = Roboto({
 });
 
 export const metadata: Metadata = {
-  title: `${site.name} | ${site.tagline}`,
+  title: {
+    default: `${site.name} | ${site.tagline}`,
+    template: `%s | ${site.name}`,
+  },
   description: `${site.name} — interventional pain management in Duluth, GA. ${site.services
     .slice(0, 4)
     .join(", ")} and more.`,
@@ -40,7 +44,10 @@ export default function RootLayout({
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en" className={roboto.variable}>
-      <body className="bg-sand-500 font-sans antialiased">{children}</body>
+      <body className="relative bg-sand-500 font-sans antialiased">
+        <SiteHeader />
+        {children}
+      </body>
     </html>
   );
 }
