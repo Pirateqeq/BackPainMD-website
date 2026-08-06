@@ -10,10 +10,7 @@ export const metadata: Metadata = {
 
 export default function AboutPage() {
   return (
-    <PageShell
-      title="About the clinic"
-      lead="Complete spine care and pain management, delivered by a double board-certified Anesthesiology and Pain Management physician."
-    >
+    <PageShell title="About the clinic">
       <div>
         <div className="max-w-2xl space-y-12">
           <section>
@@ -71,24 +68,7 @@ export default function AboutPage() {
           </section>
 
           <section>
-            <h2 className="text-xl font-medium tracking-tight sm:text-2xl">
-              What to expect
-            </h2>
-            <ul className="mt-4 space-y-2">
-              {site.highlights.map((item) => (
-                <li
-                  key={item}
-                  className="flex items-baseline gap-3 text-base text-ink/80"
-                >
-                  <span aria-hidden className="text-sand-500">
-                    &middot;
-                  </span>
-                  <span>{item}</span>
-                </li>
-              ))}
-            </ul>
-
-            <div className="mt-8 flex flex-wrap gap-3">
+            <div className="flex flex-wrap gap-3">
               <Link
                 href="/services"
                 className="rounded-full bg-ink px-6 py-3 text-[11px] font-medium uppercase tracking-[0.06em] text-white transition hover:opacity-90"

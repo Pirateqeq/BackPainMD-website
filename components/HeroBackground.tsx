@@ -12,7 +12,7 @@ export default function HeroBackground() {
     <>
       <Image
         src={BGImage}
-        alt="Background Image"
+        alt=""
         fill
         priority
         quality={90}
@@ -21,7 +21,7 @@ export default function HeroBackground() {
       />
       <div
         aria-hidden
-        className="absolute inset-0 bg-linear-to-b from-black/25 via-black/10 to-black/25"
+        className="absolute inset-0 bg-linear-to-b from-black/30 via-black/25 to-black/40"
       />
     </>
   );

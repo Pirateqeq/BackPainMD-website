@@ -9,7 +9,7 @@ export default function ServiceList() {
           key={service}
           className="flex items-baseline gap-3 text-[15px] text-white/95 sm:text-lg"
         >
-          <span aria-hidden className="text-white/60">
+          <span aria-hidden className="text-white/70">
             &middot;
           </span>
           <span>{service}</span>

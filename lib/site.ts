@@ -39,7 +39,7 @@ export const site = {
   phone: { display: "678-404-7643", href: "tel:+16784047643" },
   fax: { display: "678-348-7331" },
   email: { display: "admin@backpainmd.org", href: "mailto:admin@backpainmd.org" },
-  hours: "Open 7 days a week",
+  hours: "9:00 AM – 5:00 PM",
 } as const;
 
 /** Primary navigation. */
@@ -85,7 +85,7 @@ export const procedures = [
   {
     name: "Radio Frequency Ablation (RFA)",
     description:
-      "RFA is a procedure that uses a specialized machine to interrupts nerve conduction. A small needle safely delivers an electrical current to the nerves, providing lower back pain relief to the lower back that lasts from several months to years.",
+      "RFA is a procedure that uses a specialized machine to interrupts nerve conduction. A small needle safely delivers an electrical current to the nerves, providing pain relief to the lower back that lasts from several months to years.",
   },
   {
     name: "Sacroiliac & Facet Joint Injection",
@@ -95,7 +95,7 @@ export const procedures = [
   {
     name: "Trigger Point Injection (TPI)",
     description:
-      "TPI is a procedure that uses an injected local anesthetic or steroid treats painful areas of muscle or knots.",
+      "TPI is a procedure that uses an injected local anesthetic or steroid to treat painful areas of muscle or knots.",
   },
   {
     name: "Kyphoplasty / Vertebroplasty",
@@ -118,7 +118,6 @@ export const procedures = [
 export const otherProcedures = [
   "Occipital & Sphenopalatine Ganglion Blocks",
   "Sympathetic Nerve Blocks — Stellate ganglion, Celiac plexus, Hypogastric, Ganglion impar",
-  "Radiofrequency Ablation",
   "Peripheral nerve and joint blocks",
   "Ketamine Infusion",
 ] as const;

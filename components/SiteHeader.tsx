@@ -24,7 +24,7 @@ export default function SiteHeader() {
   const linkBase =
     "rounded-full px-3 py-1.5 text-sm transition hover:opacity-100 focus:outline-none focus-visible:ring-2";
   const linkIdle = overHero
-    ? "text-white/80 hover:text-white focus-visible:ring-white/70"
+    ? "text-white/90 drop-shadow-sm hover:text-white focus-visible:ring-white/70"
     : "text-ink/60 hover:text-ink focus-visible:ring-ink/30";
   const linkActive = overHero
     ? "bg-white/15 text-white"

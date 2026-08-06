@@ -30,13 +30,13 @@ export default function ServicesPage() {
               <div key={procedure.name}>
                 <dt className="border-b border-sand-300 pb-2 text-base font-medium text-ink">
                   {procedure.name}
+                </dt>
+                <dd className="mt-3 text-[15px] leading-relaxed text-ink/75">
                   {"subtitle" in procedure && procedure.subtitle && (
-                    <span className="block text-sm font-normal text-ink/50">
+                    <span className="mb-1 block text-sm text-ink/50">
                       {procedure.subtitle}
                     </span>
                   )}
-                </dt>
-                <dd className="mt-3 text-[15px] leading-relaxed text-ink/75">
                   {procedure.description}
                 </dd>
               </div>
@@ -48,11 +48,11 @@ export default function ServicesPage() {
           <h2 className="text-xl font-medium tracking-tight sm:text-2xl">
             Other procedures
           </h2>
-          <ul className="mt-6 grid gap-2 sm:grid-cols-2">
+          <ul className="mt-6 sm:columns-2 sm:gap-x-12">
             {otherProcedures.map((item) => (
               <li
                 key={item}
-                className="flex items-baseline gap-3 text-[15px] text-ink/80"
+                className="mb-2 flex break-inside-avoid items-baseline gap-3 text-[15px] text-ink/80"
               >
                 <span aria-hidden className="text-sand-500">
                   &middot;
@@ -96,9 +96,10 @@ export default function ServicesPage() {
           <h2 className="text-xl font-medium tracking-tight sm:text-2xl">
             Not sure which applies to you?
           </h2>
-          <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-ink/70">
+          <p className="mx-auto mt-3 max-w-xl text-balance text-[15px] leading-relaxed text-ink/70">
             Same-day appointments are available seven days a week, with
-            multilingual support on-site.
+            multilingual support{" "}
+            <span className="whitespace-nowrap">on-site</span>.
           </p>
           <div className="mt-7 flex flex-wrap justify-center gap-3">
             <a

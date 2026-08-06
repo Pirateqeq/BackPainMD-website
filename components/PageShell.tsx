@@ -27,7 +27,9 @@ export default function PageShell({
           )}
         </header>
 
-        <div className="mt-12 sm:mt-16">{children}</div>
+        <div className={lead ? "mt-12 sm:mt-16" : "mt-8 sm:mt-10"}>
+          {children}
+        </div>
       </div>
     </main>
   );
