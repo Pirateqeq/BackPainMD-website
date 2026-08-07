@@ -53,7 +53,7 @@ export const nav = [
 /** About page. */
 export const about = {
   mission:
-    "Back Pain MD provides complete spine care and pain management. Our double board-certified Anesthesiology and Pain Management physician can assist you to a pain-free lifestyle.",
+    "Back Pain MD, a privately owned clinic, provides complete spine care and pain management. Our double board-certified Anesthesiology and Interventional Pain Management physicians can assist you to a pain-free lifestyle",
   prioritiesIntro:
     "As you receive care and treatment, we prioritize your ability to:",
   priorities: ["Enhance functionality", "Minimize your pain"],
