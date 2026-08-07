@@ -44,7 +44,7 @@ export default function RootLayout({
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en" className={roboto.variable}>
-      <body className="relative bg-sand-500 font-sans antialiased">
+      <body className="bg-sand-500 font-sans antialiased">
         <SiteHeader />
         {children}
       </body>

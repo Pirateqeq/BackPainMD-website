@@ -1,11 +1,9 @@
 import Image from "next/image";
-import BGImage from "@/public/bg_image.jpg"
+import BGImage from "@/public/bg_image.jpg";
 
 /**
- * Full-bleed background render plus a subtle scrim that keeps white text
- * legible over the lighter areas of the image.
- *
- * Expects the render at `public/hero.jpg`.
+ * Full-bleed background render plus a scrim that keeps white text legible
+ * over the lighter areas of the image.
  */
 export default function HeroBackground() {
   return (
