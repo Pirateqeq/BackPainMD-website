@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Roboto } from "next/font/google";
 import SiteHeader from "@/components/SiteHeader";
+import SiteFooter from "@/components/SiteFooter";
 import { site } from "@/lib/site";
 import "./globals.css";
 
@@ -12,6 +13,8 @@ const roboto = Roboto({
 });
 
 export const metadata: Metadata = {
+  // Resolves relative URLs (canonical links, social preview image) to the live site.
+  metadataBase: new URL(site.url),
   title: {
     default: `${site.name} | ${site.tagline}`,
     template: `%s | ${site.name}`,
@@ -32,6 +35,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     siteName: site.name,
   },
+  twitter: { card: "summary_large_image" },
   robots: { index: true, follow: true },
 };
 
@@ -47,6 +51,7 @@ export default function RootLayout({
       <body className="bg-sand-500 font-sans antialiased">
         <SiteHeader />
         {children}
+        <SiteFooter />
       </body>
     </html>
   );

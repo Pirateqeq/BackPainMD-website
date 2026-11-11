@@ -6,8 +6,10 @@
 export const site = {
   name: "Back Pain MD",
   tagline: "Personal Injury & Car Accidents",
+  /** Canonical address of the live site, no trailing slash. */
+  url: "https://www.backpainmd.org",
 
-  /** Short selling points — shown on the home hero and the location page. */
+  /** Short selling points — shown on the location page. */
   highlights: [
     "Same-Day Appointments Available",
     "Open 7 days a week",
@@ -35,10 +37,16 @@ export const site = {
     postalCode: "30096",
     mapsUrl:
       "https://maps.google.com/?q=4500+Satellite+Blvd+Suite+1140+Duluth+GA+30096",
+    /** Keyless Google Maps embed, used for the map on the location page. */
+    embedUrl:
+      "https://maps.google.com/maps?q=4500+Satellite+Blvd+Suite+1140+Duluth+GA+30096&output=embed",
   },
   phone: { display: "678-404-7643", href: "tel:+16784047643" },
   fax: { display: "678-348-7331" },
-  email: { display: "admin@backpainmd.org", href: "mailto:admin@backpainmd.org" },
+  email: {
+    display: "admin@backpainmd.org",
+    href: "mailto:admin@backpainmd.org",
+  },
   hours: "9:00 AM – 5:00 PM",
 } as const;
 
@@ -53,7 +61,7 @@ export const nav = [
 /** About page. */
 export const about = {
   mission:
-    "Back Pain MD, a privately owned clinic, provides complete spine care and pain management. Our double board-certified Anesthesiology and Interventional Pain Management physicians can assist you to a pain-free lifestyle",
+    "Back Pain MD, a privately owned clinic, provides complete spine care and pain management. Our double board-certified Anesthesiology and Interventional Pain Management physicians can assist you to a pain-free lifestyle.",
   prioritiesIntro:
     "As you receive care and treatment, we prioritize your ability to:",
   priorities: ["Enhance functionality", "Minimize your pain"],
@@ -85,7 +93,7 @@ export const procedures = [
   {
     name: "Radio Frequency Ablation (RFA)",
     description:
-      "RFA is a procedure that uses a specialized machine to interrupts nerve conduction. A small needle safely delivers an electrical current to the nerves, providing pain relief to the lower back that lasts from several months to years.",
+      "RFA is a procedure that uses a specialized machine to interrupt nerve conduction. A small needle safely delivers an electrical current to the nerves, providing pain relief to the lower back that lasts from several months to years.",
   },
   {
     name: "Sacroiliac & Facet Joint Injection",
@@ -159,3 +167,11 @@ export const conditionGroups = [
     ],
   },
 ] as const;
+
+/** The clinic's physician, shown on the home and about pages. */
+export const physician = {
+  name: "Emily Kurokawa, MD",
+  /** `name` split into parts for search-engine structured data. */
+  personName: "Emily Kurokawa",
+  credential: "MD",
+} as const;

@@ -2,7 +2,8 @@ import type { ReactNode } from "react";
 
 /**
  * Shared wrapper for the inner pages: sand background, page title,
- * optional lead paragraph, and a centered content column.
+ * optional lead paragraph, and a centered content column. Fills the viewport
+ * below the 4rem header, so the footer never floats mid-screen.
  */
 export default function PageShell({
   title,
@@ -14,7 +15,7 @@ export default function PageShell({
   children: ReactNode;
 }) {
   return (
-    <main className="min-h-dvh bg-sand-50 text-ink">
+    <main className="min-h-[calc(100dvh-4rem)] bg-sand-50 text-ink">
       <div className="mx-auto w-full max-w-5xl px-6 pt-12 pb-20 sm:px-8 sm:pt-16 sm:pb-28">
         <header className="max-w-2xl">
           <h1 className="text-3xl font-normal tracking-tight sm:text-5xl">

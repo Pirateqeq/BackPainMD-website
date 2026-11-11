@@ -7,13 +7,16 @@ import { conditionGroups, otherProcedures, procedures, site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Services & Injections",
+  alternates: { canonical: "/services" },
   description: `Outpatient pain procedures including ${procedures
     .slice(0, 4)
     .map((p) => p.name)
     .join(", ")} and more.`,
 };
 
-const rule = "border-b border-sand-300 pb-2 font-medium text-ink";
+/** Shared card surface for procedures and condition groups. */
+const card =
+  "rounded-2xl border border-sand-100 bg-white/70 p-6 shadow-[0_1px_2px_rgb(0_0_0/0.03)] sm:p-7";
 
 export default function ServicesPage() {
   return (
@@ -22,16 +25,18 @@ export default function ServicesPage() {
         <section>
           <SectionHeading>Outpatient treatments</SectionHeading>
 
-          <dl className="mt-8 grid gap-x-12 gap-y-10 sm:grid-cols-2">
+          <dl className="mt-8 grid gap-4 sm:grid-cols-2 sm:gap-5">
             {procedures.map((procedure) => (
-              <div key={procedure.name}>
-                <dt className={`text-base ${rule}`}>{procedure.name}</dt>
-                <dd className="mt-3 text-[15px] leading-relaxed text-ink/75">
+              <div key={procedure.name} className={card}>
+                <dt className="text-base font-medium text-ink">
+                  {procedure.name}
                   {"subtitle" in procedure && (
-                    <span className="mb-1 block text-sm text-ink/50">
+                    <span className="mt-1 block text-sm font-normal text-ink/50">
                       {procedure.subtitle}
                     </span>
                   )}
+                </dt>
+                <dd className="mt-3 text-[15px] leading-relaxed text-ink/75">
                   {procedure.description}
                 </dd>
               </div>
@@ -51,10 +56,12 @@ export default function ServicesPage() {
         <section>
           <SectionHeading>Conditions we treat</SectionHeading>
 
-          <div className="mt-8 grid gap-10 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-8 grid gap-4 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3">
             {conditionGroups.map((group) => (
-              <div key={group.title}>
-                <h3 className={`text-[15px] ${rule}`}>{group.title}</h3>
+              <div key={group.title} className={card}>
+                <h3 className="text-base font-medium text-ink">
+                  {group.title}
+                </h3>
                 <BulletList
                   items={group.items}
                   className="mt-3 space-y-2"
