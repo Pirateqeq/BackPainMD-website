@@ -35,6 +35,9 @@ export const site = {
     postalCode: "30096",
     mapsUrl:
       "https://maps.google.com/?q=4500+Satellite+Blvd+Suite+1140+Duluth+GA+30096",
+    /** Keyless Google Maps embed, used for the map on the location page. */
+    embedUrl:
+      "https://maps.google.com/maps?q=4500+Satellite+Blvd+Suite+1140+Duluth+GA+30096&output=embed",
   },
   phone: { display: "678-404-7643", href: "tel:+16784047643" },
   fax: { display: "678-348-7331" },

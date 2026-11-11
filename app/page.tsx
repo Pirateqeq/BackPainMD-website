@@ -1,28 +1,39 @@
 import HeroBackground from "@/components/HeroBackground";
 import HeroHeading from "@/components/HeroHeading";
 import ServiceList from "@/components/ServiceList";
-import ContactPills from "@/components/ContactPills";
+import HeroContact from "@/components/HeroContact";
+import Button from "@/components/Button";
 import StructuredData from "@/components/StructuredData";
+import { site } from "@/lib/site";
 
 /**
- * SiteHeader sits above this page in normal flow and is 4rem tall, so the
- * hero targets `100dvh - 4rem` to fill exactly one viewport without
- * introducing a stray scrollbar.
+ * The hero fills the viewport and slides up under the sticky 4rem SiteHeader
+ * (`-mt-16`), so the header can sit transparently over the photo. The extra
+ * top padding keeps the content clear of it.
  */
 export default function Home() {
   return (
-    <main className="relative min-h-[calc(100dvh-4rem)] overflow-hidden bg-sand-500">
+    <main className="relative -mt-16 min-h-dvh overflow-hidden bg-sand-500">
       <HeroBackground />
 
-      <div className="relative z-10 mx-auto flex min-h-[calc(100dvh-4rem)] w-full max-w-3xl flex-col items-center px-6 pt-12 pb-16 text-center sm:px-8 sm:pt-20 sm:pb-20">
+      <div className="relative z-10 mx-auto flex min-h-dvh w-full max-w-3xl flex-col items-center px-6 pt-28 pb-16 text-center sm:px-8 sm:pt-36 sm:pb-20">
         <HeroHeading />
 
-        <div className="mt-8 sm:mt-12">
+        <div className="mt-8 flex flex-wrap justify-center gap-3 sm:mt-10">
+          <Button href={site.phone.href} variant="light">
+            Call {site.phone.display}
+          </Button>
+          <Button href={site.address.mapsUrl} variant="lightOutline">
+            Get directions
+          </Button>
+        </div>
+
+        <div className="mt-12 sm:mt-14">
           <ServiceList />
         </div>
 
-        <div className="mt-12 w-full max-w-md sm:mt-14 sm:max-w-none">
-          <ContactPills />
+        <div className="mt-auto w-full pt-12 sm:pt-14">
+          <HeroContact />
         </div>
       </div>
 
