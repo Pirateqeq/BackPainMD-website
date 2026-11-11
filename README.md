@@ -74,6 +74,7 @@ read from it, so most text changes need no edits anywhere else.
 | `procedures`      | Services page — procedures with descriptions       |
 | `otherProcedures` | Services page — shorter procedure list             |
 | `conditionGroups` | Services page — conditions treated, grouped        |
+| `physician`       | Physician name, shown on the Home and About pages  |
 
 Adding a page means creating `app/<route>/page.tsx` (wrap it in
 `components/PageShell.tsx` to match the other inner pages) and adding it to

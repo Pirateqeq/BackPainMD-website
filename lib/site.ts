@@ -41,7 +41,10 @@ export const site = {
   },
   phone: { display: "678-404-7643", href: "tel:+16784047643" },
   fax: { display: "678-348-7331" },
-  email: { display: "admin@backpainmd.org", href: "mailto:admin@backpainmd.org" },
+  email: {
+    display: "admin@backpainmd.org",
+    href: "mailto:admin@backpainmd.org",
+  },
   hours: "9:00 AM – 5:00 PM",
 } as const;
 
@@ -162,3 +165,8 @@ export const conditionGroups = [
     ],
   },
 ] as const;
+
+/** The clinic's physician, shown on the home and about pages. */
+export const physician = {
+  name: "Emily Kurokawa, MD",
+} as const;

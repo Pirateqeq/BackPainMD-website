@@ -4,6 +4,7 @@ import ServiceList from "@/components/ServiceList";
 import HeroContact from "@/components/HeroContact";
 import Button from "@/components/Button";
 import StructuredData from "@/components/StructuredData";
+import PhysicianFeature from "@/components/PhysicianFeature";
 import { site } from "@/lib/site";
 
 /**
@@ -13,29 +14,33 @@ import { site } from "@/lib/site";
  */
 export default function Home() {
   return (
-    <main className="relative -mt-16 min-h-dvh overflow-hidden bg-sand-500">
-      <HeroBackground />
+    <main className="-mt-16">
+      <div className="relative min-h-dvh overflow-hidden bg-sand-500">
+        <HeroBackground />
 
-      <div className="relative z-10 mx-auto flex min-h-dvh w-full max-w-3xl flex-col items-center px-6 pt-28 pb-16 text-center sm:px-8 sm:pt-36 sm:pb-20">
-        <HeroHeading />
+        <div className="relative z-10 mx-auto flex min-h-dvh w-full max-w-3xl flex-col items-center px-6 pt-28 pb-16 text-center sm:px-8 sm:pt-36 sm:pb-20">
+          <HeroHeading />
 
-        <div className="mt-8 flex flex-wrap justify-center gap-3 sm:mt-10">
-          <Button href={site.phone.href} variant="light">
-            Call {site.phone.display}
-          </Button>
-          <Button href={site.address.mapsUrl} variant="lightOutline">
-            Get directions
-          </Button>
-        </div>
+          <div className="mt-8 flex flex-wrap justify-center gap-3 sm:mt-10">
+            <Button href={site.phone.href} variant="light">
+              Call {site.phone.display}
+            </Button>
+            <Button href={site.address.mapsUrl} variant="lightOutline">
+              Get directions
+            </Button>
+          </div>
 
-        <div className="mt-12 sm:mt-14">
-          <ServiceList />
-        </div>
+          <div className="mt-12 sm:mt-14">
+            <ServiceList />
+          </div>
 
-        <div className="mt-auto w-full pt-12 sm:pt-14">
-          <HeroContact />
+          <div className="mt-auto w-full pt-12 sm:pt-14">
+            <HeroContact />
+          </div>
         </div>
       </div>
+
+      <PhysicianFeature />
 
       <StructuredData />
     </main>
