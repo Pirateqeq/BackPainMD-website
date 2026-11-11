@@ -56,7 +56,7 @@ export const nav = [
 /** About page. */
 export const about = {
   mission:
-    "Back Pain MD, a privately owned clinic, provides complete spine care and pain management. Our double board-certified Anesthesiology and Interventional Pain Management physicians can assist you to a pain-free lifestyle",
+    "Back Pain MD, a privately owned clinic, provides complete spine care and pain management. Our double board-certified Anesthesiology and Interventional Pain Management physicians can assist you to a pain-free lifestyle.",
   prioritiesIntro:
     "As you receive care and treatment, we prioritize your ability to:",
   priorities: ["Enhance functionality", "Minimize your pain"],
@@ -88,7 +88,7 @@ export const procedures = [
   {
     name: "Radio Frequency Ablation (RFA)",
     description:
-      "RFA is a procedure that uses a specialized machine to interrupts nerve conduction. A small needle safely delivers an electrical current to the nerves, providing pain relief to the lower back that lasts from several months to years.",
+      "RFA is a procedure that uses a specialized machine to interrupt nerve conduction. A small needle safely delivers an electrical current to the nerves, providing pain relief to the lower back that lasts from several months to years.",
   },
   {
     name: "Sacroiliac & Facet Joint Injection",
