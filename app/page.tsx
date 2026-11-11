@@ -11,11 +11,14 @@ import { site } from "@/lib/site";
  * The hero fills the viewport and slides up under the sticky 4rem SiteHeader
  * (`-mt-16`), so the header can sit transparently over the photo. The extra
  * top padding keeps the content clear of it.
+ *
+ * The physician card shares the hero's wrapper, so the background photo runs
+ * on behind it instead of ending in a hard edge.
  */
 export default function Home() {
   return (
     <main className="-mt-16">
-      <div className="relative min-h-dvh overflow-hidden bg-sand-500">
+      <div className="relative overflow-hidden bg-sand-500">
         <HeroBackground />
 
         <div className="relative z-10 mx-auto flex min-h-dvh w-full max-w-3xl flex-col items-center px-6 pt-28 pb-16 text-center sm:px-8 sm:pt-36 sm:pb-20">
@@ -38,9 +41,9 @@ export default function Home() {
             <HeroContact />
           </div>
         </div>
-      </div>
 
-      <PhysicianFeature />
+        <PhysicianFeature />
+      </div>
 
       <StructuredData />
     </main>
