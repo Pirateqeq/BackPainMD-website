@@ -19,7 +19,7 @@ export default function AboutPage() {
     <PageShell title="About the clinic">
       {/* Physician card: right column on desktop, compact row at the top on mobile. */}
       <div className="grid gap-12 lg:grid-cols-[minmax(0,1fr)_17rem] lg:gap-16">
-        <figure className="grid grid-cols-[7.5rem_1fr] items-center gap-5 lg:sticky lg:top-24 lg:order-2 lg:block lg:self-start">
+        <figure className="grid grid-cols-[7.5rem_1fr] items-center gap-5 lg:order-2 lg:block lg:self-start">
           <Image
             src={WhiteCoat}
             alt={physician.name}
