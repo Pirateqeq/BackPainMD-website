@@ -7,6 +7,7 @@ import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Location & Contact",
+  alternates: { canonical: "/location" },
   description: `${site.name} is located at ${site.address.line}. ${site.hours}. Call ${site.phone.display}.`,
 };
 

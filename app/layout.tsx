@@ -13,6 +13,8 @@ const roboto = Roboto({
 });
 
 export const metadata: Metadata = {
+  // Resolves relative URLs (canonical links, social preview image) to the live site.
+  metadataBase: new URL(site.url),
   title: {
     default: `${site.name} | ${site.tagline}`,
     template: `%s | ${site.name}`,
@@ -33,6 +35,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     siteName: site.name,
   },
+  twitter: { card: "summary_large_image" },
   robots: { index: true, follow: true },
 };
 

@@ -5,10 +5,17 @@ import HeroContact from "@/components/HeroContact";
 import Button from "@/components/Button";
 import StructuredData from "@/components/StructuredData";
 import PhysicianFeature from "@/components/PhysicianFeature";
+import type { Metadata } from "next";
 import { site } from "@/lib/site";
 
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+};
+
 /**
- * The hero fills the viewport and slides up under the sticky 4rem SiteHeader
+ * From the `sm` breakpoint up, the hero fills the viewport (on phones it is
+ * only as tall as its content, so the physician card follows straight after
+ * the contact line). It slides up under the sticky 4rem SiteHeader
  * (`-mt-16`), so the header can sit transparently over the photo. The extra
  * top padding keeps the content clear of it.
  *
@@ -21,7 +28,7 @@ export default function Home() {
       <div className="relative overflow-hidden bg-sand-500">
         <HeroBackground />
 
-        <div className="relative z-10 mx-auto flex min-h-dvh w-full max-w-3xl flex-col items-center px-6 pt-28 pb-16 text-center sm:px-8 sm:pt-36 sm:pb-20">
+        <div className="relative z-10 mx-auto flex w-full sm:min-h-dvh max-w-3xl flex-col items-center px-6 pt-28 pb-16 text-center sm:px-8 sm:pt-36 sm:pb-20">
           <HeroHeading />
 
           <div className="mt-8 flex flex-wrap justify-center gap-3 sm:mt-10">

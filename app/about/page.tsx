@@ -9,6 +9,7 @@ import { about, physician, site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "About",
+  alternates: { canonical: "/about" },
   description: about.mission,
 };
 

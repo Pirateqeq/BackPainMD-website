@@ -7,6 +7,7 @@ import { conditionGroups, otherProcedures, procedures, site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Services & Injections",
+  alternates: { canonical: "/services" },
   description: `Outpatient pain procedures including ${procedures
     .slice(0, 4)
     .map((p) => p.name)

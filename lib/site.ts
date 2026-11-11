@@ -6,8 +6,10 @@
 export const site = {
   name: "Back Pain MD",
   tagline: "Personal Injury & Car Accidents",
+  /** Canonical address of the live site, no trailing slash. */
+  url: "https://www.backpainmd.org",
 
-  /** Short selling points — shown on the home hero and the location page. */
+  /** Short selling points — shown on the location page. */
   highlights: [
     "Same-Day Appointments Available",
     "Open 7 days a week",
@@ -169,4 +171,7 @@ export const conditionGroups = [
 /** The clinic's physician, shown on the home and about pages. */
 export const physician = {
   name: "Emily Kurokawa, MD",
+  /** `name` split into parts for search-engine structured data. */
+  personName: "Emily Kurokawa",
+  credential: "MD",
 } as const;

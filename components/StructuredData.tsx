@@ -1,4 +1,5 @@
-import { site } from "@/lib/site";
+import Scrubs from "@/assets/kurokawa-scrubs.webp";
+import { physician, site } from "@/lib/site";
 
 /** schema.org MedicalClinic markup — helps local search surface the practice. */
 export default function StructuredData() {
@@ -7,7 +8,9 @@ export default function StructuredData() {
     "@type": "MedicalClinic",
     name: site.name,
     description: site.tagline,
-    telephone: site.phone.display,
+    url: site.url,
+    // E.164 form of the number in `site.phone.href` ("tel:+1…").
+    telephone: site.phone.href.replace("tel:", ""),
     email: site.email.display,
     address: {
       "@type": "PostalAddress",
@@ -18,6 +21,13 @@ export default function StructuredData() {
       addressCountry: "US",
     },
     hasMap: site.address.mapsUrl,
+    employee: {
+      "@type": "Person",
+      name: physician.personName,
+      honorificSuffix: physician.credential,
+      jobTitle: "Physician",
+      image: `${site.url}${Scrubs.src}`,
+    },
     availableService: site.services.map((name) => ({
       "@type": "MedicalProcedure",
       name,

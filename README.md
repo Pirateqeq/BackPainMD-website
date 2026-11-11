@@ -51,14 +51,19 @@ npm run dev
 app/
   layout.tsx          Root layout: font, site-wide metadata, header
   globals.css         Tailwind import and theme (colors, font)
-  page.tsx            Home — full-screen hero
+  page.tsx            Home — full-screen hero and physician card
   about/page.tsx      About — mission, approach, partner providers
   services/page.tsx   Services — procedures and conditions treated
-  location/page.tsx   Location — address, phone, fax, email, hours
-components/           Reusable UI pieces (header, buttons, lists, hero)
-lib/site.ts           All site text and contact details
+  location/page.tsx   Location — address, phone, fax, email, hours, map
+  not-found.tsx       "Page not found" screen (exported as 404.html)
+  sitemap.ts          sitemap.xml, built from the navigation links
+  robots.ts           robots.txt
+  icon.svg            Browser-tab icon
+  apple-icon.png      Home-screen icon for iPhone and iPad
+  opengraph-image.jpg Preview image for shared links (+ .alt.txt)
+components/           Reusable UI pieces (header, footer, buttons, lists, hero)
+lib/site.ts           All site text, contact details, and the site's URL
 assets/               Images imported by components
-public/               Files served as-is at the site root
 ```
 
 ## Editing content
@@ -68,7 +73,7 @@ read from it, so most text changes need no edits anywhere else.
 
 | Export            | Used for                                           |
 | ----------------- | -------------------------------------------------- |
-| `site`            | Name, tagline, services, address, phone, fax, email, hours, highlights |
+| `site`            | Name, tagline, live URL, services, address, phone, fax, email, hours, highlights |
 | `nav`             | Header navigation links                            |
 | `about`           | About page text                                    |
 | `procedures`      | Services page — procedures with descriptions       |
@@ -95,8 +100,8 @@ hex values.
 
 Put images in `assets/` and import them, as `components/HeroBackground.tsx`
 does. Imported images get a content-hashed URL, so browsers can cache them
-safely. Files in `public/` are copied as-is, so don't keep a second copy of an
-imported image there.
+safely. If you add a `public/` folder, its files are copied as-is, so don't
+keep a second copy of an imported image there.
 
 Image optimization is turned off (`images.unoptimized` in `next.config.ts`,
 required for static export), so every visitor downloads the original file.
