@@ -174,4 +174,31 @@ export const physician = {
   /** `name` split into parts for search-engine structured data. */
   personName: "Emily Kurokawa",
   credential: "MD",
+
+  /**
+   * Bio supplied by the clinic, one string per paragraph. The first paragraph
+   * doubles as the summary on the home page card.
+   */
+  bio: [
+    "Dr. Emily Kurokawa is a double board-certified physician specializing in Anesthesiology and Perioperative Medicine, and Interventional and Chronic Pain Management.",
+    "A Georgia native, she graduated from Milton High School in Alpharetta and earned her Bachelor of Science degree from Georgia State University. She received her Doctor of Medicine (M.D.) degree from the Medical University of the Americas. She completed her anesthesiology residency at the Medical College of Georgia in Augusta, where she was voted by her peers to receive the Resident Educator Award. During residency, she served on multiple committees dedicated to physician education and the development of advanced perioperative ultrasound skills. She then completed a fellowship in Chronic and Interventional Pain Management at the University at Buffalo Jacobs School of Medicine and Biomedical Sciences. There, she gained specialized expertise in cancer pain management at the world-renowned Roswell Park Comprehensive Cancer Center.",
+    "While serving as Medical Director at Wellstar North Fulton Pain Center, Dr. Kurokawa was voted among Atlanta’s Top Doctors and received the Provider Award in recognition of her clinical excellence and patient care.",
+    "Dr. Kurokawa is an active member of the American Society of Regional Anesthesia and Pain Medicine, the American Society of Anesthesiologists, the American Medical Association, and the Georgia Society of Anesthesiologists.",
+    "She uses her extensive training to treat a wide range of pain conditions affecting the spine, head, neck, chest, abdomen, and extremities. Her procedural expertise includes epidural injections, sympathetic nerve blocks, joint injections, peripheral nerve blocks, platelet-rich plasma, radiofrequency denervation, spinal cord stimulator trials and implants, intrathecal pump trials and implants, and kyphoplasty for vertebral compression fractures. She has a particular interest in acute regional pain, post-surgical pain syndromes, and cancer-related pain.",
+    "In addition to her pain management practice, Dr. Kurokawa continues to provide anesthesiology services on her days off. She is a dedicated physician whose passion is rooted in the relationships she builds with her patients and in helping them improve their quality of life.",
+  ],
+
+  /** From the bio, for search-engine structured data. */
+  education: [
+    "Georgia State University",
+    "Medical University of the Americas",
+    "Medical College of Georgia",
+    "University at Buffalo Jacobs School of Medicine and Biomedical Sciences",
+  ],
+  memberships: [
+    "American Society of Regional Anesthesia and Pain Medicine",
+    "American Society of Anesthesiologists",
+    "American Medical Association",
+    "Georgia Society of Anesthesiologists",
+  ],
 } as const;

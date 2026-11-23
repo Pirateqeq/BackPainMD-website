@@ -1,10 +1,12 @@
 import Image from "next/image";
 import Scrubs from "@/assets/kurokawa-scrubs.webp";
+import Button from "./Button";
 import { physician } from "@/lib/site";
 
 /**
  * Frosted card introducing the physician. Sits inside the home hero, below
  * the contact line, so the sand photo continues behind it with no hard edge.
+ * Shows the first paragraph of the bio; the full bio is on the About page.
  */
 export default function PhysicianFeature() {
   return (
@@ -15,9 +17,17 @@ export default function PhysicianFeature() {
           alt={physician.name}
           className="mx-auto h-auto w-full max-w-xs rounded-2xl sm:max-w-none"
         />
-        <h2 className="text-center text-3xl font-normal tracking-tight sm:text-left sm:text-4xl">
-          {physician.name}
-        </h2>
+        <div className="text-center sm:text-left">
+          <h2 className="text-3xl font-normal tracking-tight sm:text-4xl">
+            {physician.name}
+          </h2>
+          <p className="mt-4 text-base leading-relaxed text-ink/75 sm:text-lg">
+            {physician.bio[0]}
+          </p>
+          <div className="mt-7">
+            <Button href="/about#physician">Read full bio</Button>
+          </div>
+        </div>
       </div>
     </section>
   );

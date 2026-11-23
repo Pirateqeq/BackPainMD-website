@@ -26,7 +26,17 @@ export default function StructuredData() {
       name: physician.personName,
       honorificSuffix: physician.credential,
       jobTitle: "Physician",
+      description: physician.bio[0],
       image: `${site.url}${Scrubs.src}`,
+      url: `${site.url}/about#physician`,
+      alumniOf: physician.education.map((name) => ({
+        "@type": "EducationalOrganization",
+        name,
+      })),
+      memberOf: physician.memberships.map((name) => ({
+        "@type": "Organization",
+        name,
+      })),
     },
     availableService: site.services.map((name) => ({
       "@type": "MedicalProcedure",
