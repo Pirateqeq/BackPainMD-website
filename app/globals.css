@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  /* Sand palette pulled from the hero render */
+  --color-sand-50: #f2f0ec;
+  --color-sand-100: #e6e3dd;
+  --color-sand-300: #b9b3a8;
+  --color-sand-500: #8c877c;
+  --color-sand-700: #5f5b53;
+  --color-ink: #1a1a1a;
+
+  /* Roboto is loaded in app/layout.tsx via next/font */
+  --font-sans: var(--font-roboto), ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
